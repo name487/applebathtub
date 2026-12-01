@@ -4,10 +4,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Company details and product categories
+    | Company details
     |--------------------------------------------------------------------------
     |
     | Used by the header, footer, admin panel and storefront JavaScript.
+    | Product categories are managed in the admin panel (Categories).
     | Add phone and whatsapp to show call and WhatsApp buttons, e.g.
     | 'phone' => '+91 98XXXXXXXX', 'whatsapp' => '9198XXXXXXXX'.
     |
@@ -22,18 +23,6 @@ return [
         'salesOffice' => 'Jamuna Vihar, Ground Floor, C.D. Barfiwala Road, Juhu Lane, Andheri (W), Mumbai - 400 058',
         'regdOffice' => 'Shop No. 6-7, Green Court, C.D. Barfiwala Road, Juhu Lane, Andheri (W), Mumbai - 400 058',
         'social' => ['facebook' => '', 'instagram' => '', 'youtube' => ''],
-    ],
-
-    /* subs: id => name */
-    'categories' => [
-        'bathtubs' => ['name' => 'Bathtubs', 'image' => 'images/banners/classic.webp', 'subs' => [
-            'j-series' => 'J Series Whirlpool', 'jx-series' => 'JX Series Waterfall', 'classic-series' => 'Classic Freestanding',
-            'cascade-series' => 'Cascade Series', 'star-series' => 'Star Series']],
-        'spas' => ['name' => 'Spas', 'image' => 'images/banners/spa.webp', 'subs' => ['hot-tubs' => 'Massage Spas & Hot Tubs', 'swim-spas' => 'Swim Spas & Large Spas']],
-        'steam-rooms' => ['name' => 'Steam Rooms', 'image' => 'images/banners/steam.webp', 'subs' => ['steam-cabins' => 'Steam Cabins', 'shower-enclosures' => 'Shower Enclosures']],
-        'sauna' => ['name' => 'Sauna', 'image' => 'images/banners/sauna.webp', 'subs' => ['sauna-cabins' => 'Sauna Cabins', 'sauna-heaters' => 'Sauna Heaters']],
-        'steam-generators' => ['name' => 'Steam Generators', 'image' => 'images/banners/wellness.webp', 'subs' => []],
-        'chilled-showers' => ['name' => 'Chilled Showers', 'image' => 'images/banners/chill.webp', 'subs' => []],
     ],
 
     /*

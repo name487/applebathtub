@@ -2,6 +2,7 @@
 
 namespace App\Http\Requests\Admin;
 
+use App\Models\Category;
 use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Foundation\Http\FormRequest;
 use Illuminate\Support\Str;
@@ -31,15 +32,18 @@ class ProductRequest extends FormRequest
      */
     public function rules(): array
     {
-        $categories = config('shop.categories');
+        $categories = Category::options();
 
         return [
             'id' => $this->isMethod('post') ? ['required', 'string', 'max:80', Rule::unique('products', 'id')] : ['nullable'],
             'name' => ['required', 'string', 'max:120'],
             'category' => ['required', Rule::in(array_keys($categories))],
-            'sub' => ['nullable', 'string', 'max:40'],
+            'sub' => ['nullable', 'string', Rule::in([
+                (string) $this->input('category'),
+                ...array_keys($categories[$this->input('category')]['subs'] ?? []),
+            ])],
             'series' => ['array'],
-            'series.*' => [Rule::in(array_keys($categories['bathtubs']['subs']))],
+            'series.*' => [Rule::in(array_keys($categories['bathtubs']['subs'] ?? []))],
             'price' => ['nullable', 'integer', 'min:0', 'max:100000000'],
             'description' => ['nullable', 'string', 'max:10000'],
             'is_active' => ['boolean'],

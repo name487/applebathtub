@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Admin\ProductRequest;
+use App\Models\Category;
 use App\Models\OrderItem;
 use App\Models\Product;
 use Illuminate\Http\RedirectResponse;
@@ -27,7 +28,7 @@ class ProductController extends Controller
                 ->orderBy('sort_order')
                 ->paginate(30)
                 ->withQueryString(),
-            'categories' => config('shop.categories'),
+            'categories' => Category::options(),
         ]);
     }
 
@@ -38,7 +39,7 @@ class ProductController extends Controller
                 'is_active' => true, 'weight_kg' => 10, 'length_cm' => 50, 'breadth_cm' => 50, 'height_cm' => 50,
                 'drawing_count' => 0, 'series' => [], 'sizes' => [], 'images' => [], 'specs' => [], 'tags' => [],
             ]),
-            'categories' => config('shop.categories'),
+            'categories' => Category::options(),
         ]);
     }
 
@@ -57,7 +58,7 @@ class ProductController extends Controller
     {
         return view('admin.products.form', [
             'product' => $product,
-            'categories' => config('shop.categories'),
+            'categories' => Category::options(),
         ]);
     }
 

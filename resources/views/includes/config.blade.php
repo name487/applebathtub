@@ -1,11 +1,11 @@
 <?php
-/* Company details and product categories used across the whole website. Edit them in config/shop.php.
+/* Company details and product categories used across the whole website. Company details are in config/shop.php; categories are edited in the admin panel.
    The same values are passed to the JavaScript by includes/footer.php. */
 
 $site = config('shop.site');
 
-/* subs: id => name */
-$categories = config('shop.categories');
+/* Visible categories (slug => name, image, menu_group, subs), managed in Admin > Categories */
+$categories = \App\Models\Category::catalogue();
 
 /* Escape text for HTML. Laravel already provides e(), so only define it outside Laravel. */
 if (! function_exists('e')) {

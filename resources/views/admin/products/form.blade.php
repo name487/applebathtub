@@ -28,11 +28,11 @@
                             @endforeach
                         </select>
                     </div>
-                    <div class="field"><label>Sub-category</label>
+                    <div class="field"><label>Sub-category <small>(must belong to the category)</small></label>
                         <select name="sub">
                             <option value="">—</option>
                             @foreach ($categories as $id => $category)
-                                <optgroup label="{{ $category['name'] }}">
+                                <optgroup label="{{ $category['name'] }}" data-category="{{ $id }}">
                                     @forelse ($category['subs'] as $subId => $subName)
                                         <option value="{{ $subId }}" @selected(old('sub', $product->sub) === $subId)>{{ $subName }}</option>
                                     @empty
@@ -45,7 +45,7 @@
                 </div>
                 <div class="field"><label>Massage series offered <small>(bathtubs; the first ticked is the main series)</small></label>
                     <div class="actions">
-                        @foreach ($categories['bathtubs']['subs'] as $id => $name)
+                        @foreach ($categories['bathtubs']['subs'] ?? [] as $id => $name)
                             <label style="font-weight:400"><input type="checkbox" name="series[]" value="{{ $id }}" @checked(in_array($id, old('series', $product->series ?? []), true))> {{ $name }}</label>
                         @endforeach
                     </div>

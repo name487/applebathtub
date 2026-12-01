@@ -5,10 +5,12 @@ namespace App\Providers;
 use App\Enums\OrderStatus;
 use App\Enums\RefundStatus;
 use App\Models\Banner;
+use App\Models\Category;
 use App\Models\Enquiry;
 use App\Models\Order;
 use App\Models\Product;
 use App\Models\Refund;
+use App\Models\Subcategory;
 use Illuminate\Pagination\Paginator;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\View;
@@ -37,7 +39,10 @@ class AppServiceProvider extends ServiceProvider
         /* The storefront JavaScript reads products and prices from the footer. */
         View::composer('includes.footer', function ($view): void {
             $view->with('catalog', Cache::rememberForever(self::CATALOG_CACHE_KEY, function (): array {
-                $products = Product::active()->orderBy('sort_order')->get();
+                $products = Product::active()
+                    ->whereIn('category', array_keys(Category::catalogue()))
+                    ->orderBy('sort_order')
+                    ->get();
 
                 return [
                     'products' => $products->map->toCatalog()->values()->all(),
@@ -62,5 +67,14 @@ class AppServiceProvider extends ServiceProvider
         $forgetCatalog = fn () => Cache::forget(self::CATALOG_CACHE_KEY);
         Product::saved($forgetCatalog);
         Product::deleted($forgetCatalog);
+
+        $forgetCategories = function (): void {
+            Cache::forget(Category::CACHE_KEY);
+            Cache::forget(self::CATALOG_CACHE_KEY);
+        };
+        Category::saved($forgetCategories);
+        Category::deleted($forgetCategories);
+        Subcategory::saved($forgetCategories);
+        Subcategory::deleted($forgetCategories);
     }
 }

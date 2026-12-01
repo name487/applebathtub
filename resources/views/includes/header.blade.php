@@ -39,29 +39,21 @@ $pageStyles = array_merge(['style'], $pageStyles ?? []);
                 <nav id="nav">
                     <ul>
                         <li><a href="index.php">Home</a></li>
-                        <li class="has-drop"><a href="products.php?cat=bathtubs">Bathtubs</a>
+                        <?php foreach (\App\Models\Category::menu() as $item): ?>
+                        <li<?= $item['links'] || $item['slug'] === 'bathtubs' ? ' class="has-drop"' : '' ?>><a href="products.php?cat=<?= e($item['slug']) ?>"><?= e($item['label']) ?></a>
+                            <?php if ($item['links'] || $item['slug'] === 'bathtubs'): ?>
                             <ul>
-                                <?php foreach ($categories['bathtubs']['subs'] as $id => $name): ?>
-                                <li><a href="products.php?cat=bathtubs&amp;sub=<?= $id ?>"><?= e($name) ?></a></li>
+                                <?php foreach ($item['links'] as $id => $name): ?>
+                                <li><a href="<?= $item['isGroup'] ? 'products.php?cat='.e($id) : 'products.php?cat='.e($item['slug']).'&amp;sub='.e($id) ?>"><?= e($name) ?></a></li>
                                 <?php endforeach; ?>
+                                <?php if (! $item['isGroup'] && $item['slug'] === 'bathtubs'): ?>
                                 <li><a href="products.php?cat=bathtubs&amp;tag=corner">Corner Bathtubs</a></li>
                                 <li><a href="products.php?cat=bathtubs&amp;tag=round">Round Bathtubs</a></li>
+                                <?php endif; ?>
                             </ul>
+                            <?php endif; ?>
                         </li>
-                        <li class="has-drop"><a href="products.php?cat=spas">Spas</a>
-                            <ul>
-                                <?php foreach ($categories['spas']['subs'] as $id => $name): ?>
-                                <li><a href="products.php?cat=spas&amp;sub=<?= $id ?>"><?= e($name) ?></a></li>
-                                <?php endforeach; ?>
-                            </ul>
-                        </li>
-                        <li class="has-drop"><a href="products.php?cat=steam-rooms">Steam &amp; Sauna</a>
-                            <ul>
-                                <?php foreach (['steam-rooms', 'sauna', 'steam-generators', 'chilled-showers'] as $id): ?>
-                                <li><a href="products.php?cat=<?= $id ?>"><?= e($categories[$id]['name']) ?></a></li>
-                                <?php endforeach; ?>
-                            </ul>
-                        </li>
+                        <?php endforeach; ?>
                         <li><a href="customize.php">Customize</a></li>
                         <li><a href="about.php">About Us</a></li>
                         <li><a href="contact.php">Contact Us</a></li>
