@@ -19,6 +19,7 @@
             <a href="{{ route('admin.orders.index') }}" @class(['on' => request()->routeIs('admin.orders.*')])>Orders @if ($adminCounts['toShip'])<span class="count" title="To ship">{{ $adminCounts['toShip'] }}</span>@endif</a>
             <a href="{{ route('admin.refunds.index') }}" @class(['on' => request()->routeIs('admin.refunds.*')])>Refunds @if ($adminCounts['refunds'])<span class="count">{{ $adminCounts['refunds'] }}</span>@endif</a>
             <a href="{{ route('admin.products.index') }}" @class(['on' => request()->routeIs('admin.products.*')])>Products</a>
+            <a href="{{ route('admin.banners.index') }}" @class(['on' => request()->routeIs('admin.banners.*')])>Home banners</a>
             <a href="{{ route('admin.customers.index') }}" @class(['on' => request()->routeIs('admin.customers.*')])>Customers</a>
             <a href="{{ route('admin.enquiries.index') }}" @class(['on' => request()->routeIs('admin.enquiries.*')])>Enquiries @if ($adminCounts['enquiries'])<span class="count">{{ $adminCounts['enquiries'] }}</span>@endif</a>
         </nav>

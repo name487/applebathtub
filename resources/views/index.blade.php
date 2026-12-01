@@ -3,37 +3,20 @@ $pageTitle = 'Apple Bath Tub | Acrylic Bathtubs, Spas, Steam and Sauna | Apple T
 $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, whirlpool systems, massage spas, steam rooms, sauna and steam generators.';
 ?>
 @include('includes.header')
+@if ($banners->isNotEmpty())
 <div class="hero">
-    <div class="slide on"><img src="images/banners/hero-1.webp" alt="The Purest Form of Bathing Luxury">
-        <div class="wrap"><span>Cascade Series</span>
-            <h1>The Purest Form of Bathing Luxury</h1>
-            <p>Sunken and panelled hydrotherapy bathtubs with waterfall, chroma and air massage.</p><a class="btn light"
-                href="products.php?cat=bathtubs&sub=cascade-series">Shop Now</a>
+    @foreach ($banners as $banner)
+        <div @class(['slide', 'on' => $loop->first])><img src="{{ asset($banner->image) }}" alt="{{ $banner->title }}" @if (! $loop->first) loading="lazy" @endif>
+            <div class="wrap">@if ($banner->label)<span>{{ $banner->label }}</span>@endif
+                @if ($loop->first)<h1>{{ $banner->title }}</h1>@else<h2>{{ $banner->title }}</h2>@endif
+                @if ($banner->text)<p>{{ $banner->text }}</p>@endif
+                @if ($banner->button_text && $banner->link)<a class="btn light" href="{{ $banner->link }}">{{ $banner->button_text }}</a>@endif
+            </div>
         </div>
-    </div>
-    <div class="slide"><img src="images/banners/hero-4.webp" alt="Waterfall Whirlpool Bathtubs" loading="lazy">
-        <div class="wrap"><span>JX Series</span>
-            <h2>Waterfall Whirlpool Bathtubs</h2>
-            <p>Five massage packages, from JX1 Basic to JX5 Diamond.</p><a class="btn light"
-                href="products.php?cat=bathtubs&sub=jx-series">Shop Now</a>
-        </div>
-    </div>
-    <div class="slide"><img src="images/banners/hero-3.webp" alt="A Spa Experience at Home" loading="lazy">
-        <div class="wrap"><span>Hydrotherapy</span>
-            <h2>A Spa Experience at Home</h2>
-            <p>Whirlpool systems designed to relax your body and mind.</p><a class="btn light"
-                href="products.php?cat=bathtubs">Shop Now</a>
-        </div>
-    </div>
-    <div class="slide"><img src="images/banners/hero-2.webp" alt="Sunken Bathtubs for Signature Spaces" loading="lazy">
-        <div class="wrap"><span>Made to Measure</span>
-            <h2>Sunken Bathtubs for Signature Spaces</h2>
-            <p>Design your own personalised hydromassage.</p><a class="btn light"
-                href="products.php?cat=bathtubs&sub=cascade-series">Shop Now</a>
-        </div>
-    </div>
+    @endforeach
     <div class="dots" id="dots"></div>
 </div>
+@endif
 <div class="trust">
     <div><b>3 Decades</b>of bathing solutions</div>
     <div><b>15 Years</b>frame warranty</div>
@@ -125,8 +108,8 @@ $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, w
 </section>
 @include('includes.footer')
 <script>
-var slides = document.querySelectorAll('.slide'),
-    dots = document.getElementById('dots'),
+var slides = document.querySelectorAll('.hero .slide'),
+    dots = document.getElementById('dots') || document.createElement('div'),
     now = 0,
     t;
 slides.forEach(function(_, i) {
@@ -149,7 +132,7 @@ function show(i) {
         show((now + 1) % slides.length);
     }, 5500);
 }
-show(0);
+if (slides.length) show(0);
 document.getElementById('tiles').innerHTML = CATEGORIES.map(function(c) {
     var n = PRODUCTS.filter(function(p) {
         return p.category === c.id;

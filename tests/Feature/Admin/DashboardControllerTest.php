@@ -23,6 +23,8 @@ class DashboardControllerTest extends TestCase
             'refunds' => ['/admin/refunds'],
             'products' => ['/admin/products'],
             'new product' => ['/admin/products/create'],
+            'banners' => ['/admin/banners'],
+            'new banner' => ['/admin/banners/create'],
             'customers' => ['/admin/customers'],
             'enquiries' => ['/admin/enquiries'],
         ];

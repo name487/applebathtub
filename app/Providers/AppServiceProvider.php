@@ -4,6 +4,7 @@ namespace App\Providers;
 
 use App\Enums\OrderStatus;
 use App\Enums\RefundStatus;
+use App\Models\Banner;
 use App\Models\Enquiry;
 use App\Models\Order;
 use App\Models\Product;
@@ -43,6 +44,10 @@ class AppServiceProvider extends ServiceProvider
                     'prices' => (object) $products->whereNotNull('price')->pluck('price', 'id')->all(),
                 ];
             }));
+        });
+
+        View::composer('index', function ($view): void {
+            $view->with('banners', Banner::forHomePage()->get());
         });
 
         /* Badges in the admin sidebar. */

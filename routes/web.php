@@ -94,6 +94,7 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
     Route::put('refunds/{refund}', [Admin\RefundController::class, 'update'])->name('refunds.update');
 
     Route::resource('products', Admin\ProductController::class)->except('show');
+    Route::resource('banners', Admin\BannerController::class)->except('show');
 
     Route::get('customers', [Admin\CustomerController::class, 'index'])->name('customers.index');
     Route::get('customers/{customer}', [Admin\CustomerController::class, 'show'])->name('customers.show');
