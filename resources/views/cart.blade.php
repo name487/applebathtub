@@ -47,7 +47,7 @@ function render() {
         '</dd><dt>Total quantity</dt><dd>' + SHOP.quantity(c) +
         '</dd><dt>Delivery &amp; installation</dt><dd>Quoted separately</dd><dt class="grand">Total</dt><dd class="grand">' +
         APP.money(APP.total(c)) + '</dd></dl>' +
-        '<a class="gold wide" href="checkout.php">Proceed to Checkout</a><p class="hint">No payment is taken online. Final prices are confirmed in a written quotation.</p></aside></div>';
+        '<a class="gold wide" href="' + ROUTES.checkout + '">Proceed to Checkout</a><p class="hint">Pay securely online with UPI, cards, net banking or wallets via Razorpay.</p></aside></div>';
 }
 
 function setQty(k, v) {

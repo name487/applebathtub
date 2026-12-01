@@ -1,4 +1,4 @@
-/* Company details and categories are in includes/config.php */
+/* Company details and categories are in config/shop.php */
 
 /* Massage packages, transcribed from the catalogue series charts */
 (function () {
@@ -32,9 +32,5 @@
   };
 })();
 
-/* Colour choices shown on product pages. Confirm these match what the factory supplies. */
-window.COLORS = {
-  categories: { bathtubs: ['White', 'Ivory'], spas: ['White', 'Ivory'] },
-  products: { vella: ['White', 'Matt Black'] },
-  swatch: { 'White': '#ffffff', 'Ivory': '#fff4d8', 'Matt Black': '#222222' }
-};
+/* Colours (COLORS), products (PRODUCTS), prices (PRICES and PRICE_RULES) come from the server in includes/footer.blade.php.
+   Edit them in the admin panel and config/shop.php. */

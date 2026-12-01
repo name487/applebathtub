@@ -9,14 +9,16 @@ $pageStyles = array_merge(['style'], $pageStyles ?? []);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="<?= csrf_token() ?>">
+    <base href="<?= e(url('/')) ?>/">
     <title><?= e($pageTitle) ?></title>
     <meta name="description" content="<?= e($pageDescription) ?>">
-    <link rel="icon" href="images/brand/logo.png">
+    <link rel="icon" href="<?= asset('images/brand/logo.png') ?>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Marcellus&display=swap"
         rel="stylesheet">
     <?php foreach ($pageStyles as $style): ?>
-    <link rel="stylesheet" href="css/<?= $style ?>.css">
+    <link rel="stylesheet" href="<?= asset('css/'.$style.'.css') ?>">
     <?php endforeach; ?>
 </head>
 <body<?= empty($bodyClass) ? '' : ' class="' . e($bodyClass) . '"' ?>>
@@ -25,13 +27,13 @@ $pageStyles = array_merge(['style'], $pageStyles ?? []);
             <div class="wrap">
                 <div><?= phone_link($site['phone']) ?><a
                         href="mailto:<?= e($site['email']) ?>"><?= icon('mail') ?><?= e($site['email']) ?></a></div>
-                <div><span><?= e($site['company']) ?></span><a class="pill" href="contact.php">Enquire Now</a></div>
+                <div><span><?= e($site['company']) ?></span><?php if (auth()->user()?->is_admin): ?><a href="<?= route('admin.dashboard') ?>">Admin panel</a><?php endif; ?><a class="pill" href="contact.php">Enquire Now</a></div>
             </div>
         </div>
         <div class="header">
             <div class="wrap">
                 <button class="icon-btn burger" id="burger" aria-label="Menu"><?= icon('menu') ?></button>
-                <a class="logo" href="index.php"><img src="images/brand/logo.png"
+                <a class="logo" href="index.php"><img src="<?= asset('images/brand/logo.png') ?>"
                         alt="Apple Bathing Systems"><span><b><?= e($site['brand']) ?></b><small>Bathing
                             Systems</small></span></a>
                 <nav id="nav">
@@ -69,6 +71,7 @@ $pageStyles = array_merge(['style'], $pageStyles ?? []);
                     <button class="icon-btn" id="searchBtn" aria-label="Search"><?= icon('search') ?></button>
                     <a class="icon-btn" href="wishlist.php" aria-label="Wishlist"><?= icon('heart') ?><i
                             id="wishCount">0</i></a>
+                    <a class="icon-btn" href="<?= auth()->check() ? route('account') : route('login') ?>" aria-label="<?= auth()->check() ? 'My account' : 'Log in' ?>" title="<?= auth()->check() ? 'My account' : 'Log in' ?>"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0"/></svg></a>
                     <a class="icon-btn" href="cart.php" aria-label="Shopping cart"><?= icon('bag') ?><i
                             id="cartCount">0</i></a>
                 </div>

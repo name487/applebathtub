@@ -63,7 +63,12 @@ $jsonFlags = JSON_HEX_TAG | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE;
 <script>
 window.SITE = <?= json_encode($site, $jsonFlags) ?>;
 window.CATEGORIES = <?= json_encode($jsCategories, $jsonFlags) ?>;
+window.PRODUCTS = <?= json_encode($catalog['products'], $jsonFlags) ?>;
+window.PRICES = <?= json_encode($catalog['prices'], $jsonFlags) ?>;
+window.PRICE_RULES = <?= json_encode(config('shop.price_rules'), $jsonFlags) ?>;
+window.COLORS = <?= json_encode(config('shop.colors'), $jsonFlags) ?>;
+window.ROUTES = <?= json_encode(['enquiries' => route('enquiries.store'), 'checkout' => route('checkout')], $jsonFlags) ?>;
 </script>
-<?php foreach (array_merge(['config', 'products-data', 'prices', 'app'], $pageScripts ?? []) as $script): ?>
-<script src="js/<?= $script ?>.js"></script>
+<?php foreach (array_merge(['config', 'app'], $pageScripts ?? []) as $script): ?>
+<script src="<?= asset('js/'.$script.'.js') ?>"></script>
 <?php endforeach; ?>

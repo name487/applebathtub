@@ -115,15 +115,31 @@
     if (S.whatsapp) window.open('https://wa.me/' + S.whatsapp + '?text=' + encodeURIComponent(subject + '\n\n' + body), '_blank', 'noopener');
     else location.href = 'mailto:' + S.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   }
+  /* Save the enquiry to the website (it appears in the admin panel). If that fails, fall back to WhatsApp or email. */
   function bindForm(form, subject, extra) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var lines = [];
-      new FormData(form).forEach(function (v, k) { if (String(v).trim()) lines.push(k + ': ' + v); });
+      var lines = [], fields = {};
+      new FormData(form).forEach(function (v, k) { v = String(v).trim(); if (v) { lines.push(k + ': ' + v); fields[k] = fields[k] ? fields[k] + ', ' + v : v; } });
       var more = extra ? extra() : '';
-      send(subject, lines.join('\n') + (more ? '\n\n' + more : ''));
-      var note = form.querySelector('.form-note');
-      if (note) note.textContent = (S.whatsapp ? 'WhatsApp' : 'Your email app') + ' has been opened with your message. Press send there to complete the enquiry. If nothing opened, write to ' + S.email + '.';
+      if (more) fields.Details = more;
+      fields.Subject = subject;
+      var type = /^Enquiry:/.test(subject) ? 'product' : /custom/i.test(subject) ? 'customize' : 'contact';
+      var note = form.querySelector('.form-note'), button = form.querySelector('[type=submit]');
+      var token = document.querySelector('meta[name="csrf-token"]');
+      if (button) button.disabled = true;
+      fetch(window.ROUTES.enquiries, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json', 'X-CSRF-TOKEN': token ? token.content : '' },
+        body: JSON.stringify({ type: type, fields: fields })
+      }).then(function (r) {
+        if (!r.ok) throw new Error('not saved');
+        form.reset();
+        if (note) note.textContent = 'Thank you! We have received your enquiry and will contact you shortly.';
+      }).catch(function () {
+        send(subject, lines.join('\n') + (more ? '\n\n' + more : ''));
+        if (note) note.textContent = (S.whatsapp ? 'WhatsApp' : 'Your email app') + ' has been opened with your message. Press send there to complete the enquiry. If nothing opened, write to ' + S.email + '.';
+      }).then(function () { if (button) button.disabled = false; });
     });
   }
 

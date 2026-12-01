@@ -1,30 +1,11 @@
 <?php
-/* Company details and product categories used across the whole website. Edit here only.
+/* Company details and product categories used across the whole website. Edit them in config/shop.php.
    The same values are passed to the JavaScript by includes/footer.php. */
 
-$site = [
-    'brand' => 'Apple Bath Tub',
-    'company' => 'Apple Thermo Sanitation Pvt Ltd',
-    'email' => 'info@applebath.com',
-    // Add numbers to show call and WhatsApp buttons, e.g. 'phone' => '+91 98XXXXXXXX', 'whatsapp' => '9198XXXXXXXX'
-    'phone' => '',
-    'whatsapp' => '',
-    'salesOffice' => 'Jamuna Vihar, Ground Floor, C.D. Barfiwala Road, Juhu Lane, Andheri (W), Mumbai - 400 058',
-    'regdOffice' => 'Shop No. 6-7, Green Court, C.D. Barfiwala Road, Juhu Lane, Andheri (W), Mumbai - 400 058',
-    'social' => ['facebook' => '', 'instagram' => '', 'youtube' => ''],
-];
+$site = config('shop.site');
 
 /* subs: id => name */
-$categories = [
-    'bathtubs' => ['name' => 'Bathtubs', 'image' => 'images/banners/classic.webp', 'subs' => [
-        'j-series' => 'J Series Whirlpool', 'jx-series' => 'JX Series Waterfall', 'classic-series' => 'Classic Freestanding',
-        'cascade-series' => 'Cascade Series', 'star-series' => 'Star Series']],
-    'spas' => ['name' => 'Spas', 'image' => 'images/banners/spa.webp', 'subs' => ['hot-tubs' => 'Massage Spas & Hot Tubs', 'swim-spas' => 'Swim Spas & Large Spas']],
-    'steam-rooms' => ['name' => 'Steam Rooms', 'image' => 'images/banners/steam.webp', 'subs' => ['steam-cabins' => 'Steam Cabins', 'shower-enclosures' => 'Shower Enclosures']],
-    'sauna' => ['name' => 'Sauna', 'image' => 'images/banners/sauna.webp', 'subs' => ['sauna-cabins' => 'Sauna Cabins', 'sauna-heaters' => 'Sauna Heaters']],
-    'steam-generators' => ['name' => 'Steam Generators', 'image' => 'images/banners/wellness.webp', 'subs' => []],
-    'chilled-showers' => ['name' => 'Chilled Showers', 'image' => 'images/banners/chill.webp', 'subs' => []],
-];
+$categories = config('shop.categories');
 
 /* Escape text for HTML. Laravel already provides e(), so only define it outside Laravel. */
 if (! function_exists('e')) {
