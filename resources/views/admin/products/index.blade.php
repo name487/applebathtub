@@ -16,6 +16,7 @@
                     <option value="{{ $id }}" @selected(request('category') === $id)>{{ $category['name'] }}</option>
                 @endforeach
             </select>
+            <label style="font-weight:400;align-self:center"><input type="checkbox" name="featured" value="1" @checked(request('featured'))> Featured only</label>
             <button class="btn" type="submit">Filter</button>
         </form>
         <div class="table-wrap">
@@ -29,7 +30,7 @@
                             <td>{{ $categories[$product->category]['name'] ?? $product->category }}<br><small class="muted">{{ $categories[$product->category]['subs'][$product->sub] ?? $product->sub }}</small></td>
                             <td class="num">{{ $product->price ? '₹'.number_format($product->price) : 'On request' }}</td>
                             <td><small>{{ $product->weight_kg }} kg · {{ $product->length_cm }}×{{ $product->breadth_cm }}×{{ $product->height_cm }} cm</small></td>
-                            <td><span class="badge {{ $product->is_active ? 'active' : 'hidden' }}">{{ $product->is_active ? 'Visible' : 'Hidden' }}</span></td>
+                            <td><span class="badge {{ $product->is_active ? 'active' : 'hidden' }}">{{ $product->is_active ? 'Visible' : 'Hidden' }}</span>@if ($product->is_featured)<br><span class="badge confirmed">Featured</span>@endif</td>
                         </tr>
                     @empty
                         <tr><td colspan="6" class="muted">No products found. Run <code>php artisan db:seed</code> to import the catalogue.</td></tr>

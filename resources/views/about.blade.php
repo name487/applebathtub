@@ -1,28 +1,18 @@
 <?php
-$pageTitle = 'About Us | Apple Thermo Sanitation Pvt Ltd';
-$pageDescription = 'About Apple Thermo Sanitation Pvt Ltd, Mumbai: three decades of bathing systems.';
+$pageTitle = $page->meta_title;
+$pageDescription = $page->meta_description;
 ?>
 @include('includes.header')
 <div class="banner">
     <div class="wrap">
-        <h1>About Us</h1>
-        <div class="crumbs"><a href="index.php">Home</a> / About Us</div>
+        <h1>{{ $page->title }}</h1>
+        <div class="crumbs"><a href="index.php">Home</a> / {{ $page->title }}</div>
     </div>
 </div>
 <section class="block">
     <div class="wrap split">
         <div>
-            <h2>Apple Thermo Sanitation Pvt Ltd</h2>
-            <p>With urbanisation comes congestion, noise and a hectic lifestyle driven by competition. The need of the
-                hour is to unwind, and what better way to do so than in the comfort of your own home.</p>
-            <p>Apple Thermo was established three decades ago, specialising in manufacturing and designing bathroom
-                products to suit Indian conditions and habits. It was committed to bringing beautiful bathing
-                experiences which relax both your mind and body.</p>
-            <p>Based in Mumbai, Apple has carved a niche as one of India's promising and dynamic companies for bathroom
-                luxury products such as acrylic bathtubs, steam multi-function rooms, shower panels, steam and sauna
-                bath systems, whirlpool bath systems, customised swimming pools and health clubs.</p>
-            <p>Hard work and foresight complement extensive product development backed by modern production facilities.
-            </p>
+            {!! $page->body !!}
         </div>
         <img src="images/banners/hydro.webp" alt="Bathing naturally">
     </div>

@@ -97,6 +97,17 @@ class ProductControllerTest extends TestCase
         $this->assertFalse($product->refresh()->is_active);
     }
 
+    public function test_featured_products_fill_the_home_page_tabs(): void
+    {
+        $product = Product::factory()->create(['name' => 'Aurora Tub', 'is_featured' => false]);
+
+        $this->actingAs(User::factory()->admin()->create())
+            ->put(route('admin.products.update', $product), $this->form(['name' => 'Aurora Tub', 'is_featured' => '1']));
+
+        $this->assertTrue($product->refresh()->is_featured);
+        $this->get('/')->assertSee('"name":"Aurora Tub"', false)->assertSee('"featured":true', false);
+    }
+
     public function test_customers_cannot_change_products(): void
     {
         $product = Product::factory()->create(['price' => 100000]);

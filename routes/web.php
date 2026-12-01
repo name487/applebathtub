@@ -95,6 +95,9 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
 
     Route::resource('products', Admin\ProductController::class)->except('show');
     Route::resource('banners', Admin\BannerController::class)->except('show');
+    Route::resource('pages', Admin\PageController::class)->only(['index', 'edit', 'update']);
+    Route::get('settings', [Admin\SettingController::class, 'edit'])->name('settings.edit');
+    Route::put('settings', [Admin\SettingController::class, 'update'])->name('settings.update');
     Route::resource('categories', Admin\CategoryController::class)->except('show');
     Route::resource('categories.subcategories', Admin\SubcategoryController::class)->only(['store', 'update', 'destroy'])->shallow();
 

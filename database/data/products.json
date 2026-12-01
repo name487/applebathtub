@@ -27,7 +27,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 70000,
-  "sort": 0
+  "sort": 0,
+  "featured": false
  },
  {
   "id": "arion-ii",
@@ -53,7 +54,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 95500,
-  "sort": 1
+  "sort": 1,
+  "featured": false
  },
  {
   "id": "arion-iii",
@@ -79,7 +81,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 119000,
-  "sort": 2
+  "sort": 2,
+  "featured": false
  },
  {
   "id": "delux",
@@ -118,7 +121,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 176500,
-  "sort": 3
+  "sort": 3,
+  "featured": false
  },
  {
   "id": "alphine",
@@ -146,7 +150,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 120500,
-  "sort": 4
+  "sort": 4,
+  "featured": false
  },
  {
   "id": "astra",
@@ -182,7 +187,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 137500,
-  "sort": 5
+  "sort": 5,
+  "featured": false
  },
  {
   "id": "avida-iii",
@@ -213,7 +219,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 165000,
-  "sort": 6
+  "sort": 6,
+  "featured": false
  },
  {
   "id": "avida-i",
@@ -239,7 +246,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 176500,
-  "sort": 7
+  "sort": 7,
+  "featured": false
  },
  {
   "id": "avida-ii",
@@ -265,7 +273,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 68000,
-  "sort": 8
+  "sort": 8,
+  "featured": false
  },
  {
   "id": "joy-iii",
@@ -299,7 +308,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 168000,
-  "sort": 9
+  "sort": 9,
+  "featured": true
  },
  {
   "id": "joy-ii",
@@ -328,7 +338,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 83500,
-  "sort": 10
+  "sort": 10,
+  "featured": false
  },
  {
   "id": "joy-i",
@@ -354,7 +365,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 169500,
-  "sort": 11
+  "sort": 11,
+  "featured": false
  },
  {
   "id": "altura-iii",
@@ -383,7 +395,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 131500,
-  "sort": 12
+  "sort": 12,
+  "featured": false
  },
  {
   "id": "altura-i",
@@ -410,7 +423,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 134500,
-  "sort": 13
+  "sort": 13,
+  "featured": false
  },
  {
   "id": "altura-ii",
@@ -439,7 +453,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 126000,
-  "sort": 14
+  "sort": 14,
+  "featured": false
  },
  {
   "id": "aqua-ii",
@@ -471,7 +486,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 108500,
-  "sort": 15
+  "sort": 15,
+  "featured": false
  },
  {
   "id": "aqua-i",
@@ -497,7 +513,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 155000,
-  "sort": 16
+  "sort": 16,
+  "featured": false
  },
  {
   "id": "avitta-i",
@@ -528,7 +545,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 128000,
-  "sort": 17
+  "sort": 17,
+  "featured": false
  },
  {
   "id": "avitta-ii",
@@ -554,7 +572,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 125000,
-  "sort": 18
+  "sort": 18,
+  "featured": false
  },
  {
   "id": "avio-ii",
@@ -585,7 +604,8 @@
   ],
   "drawingCount": 1,
   "price": 162500,
-  "sort": 19
+  "sort": 19,
+  "featured": false
  },
  {
   "id": "avio-i",
@@ -613,7 +633,8 @@
   ],
   "drawingCount": 1,
   "price": 148500,
-  "sort": 20
+  "sort": 20,
+  "featured": false
  },
  {
   "id": "avio-iii",
@@ -641,7 +662,8 @@
   ],
   "drawingCount": 1,
   "price": 154000,
-  "sort": 21
+  "sort": 21,
+  "featured": false
  },
  {
   "id": "aston",
@@ -671,7 +693,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 245500,
-  "sort": 22
+  "sort": 22,
+  "featured": true
  },
  {
   "id": "anya",
@@ -696,7 +719,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 120000,
-  "sort": 23
+  "sort": 23,
+  "featured": true
  },
  {
   "id": "vivano",
@@ -721,7 +745,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 101000,
-  "sort": 24
+  "sort": 24,
+  "featured": false
  },
  {
   "id": "vintage",
@@ -746,7 +771,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 75500,
-  "sort": 25
+  "sort": 25,
+  "featured": false
  },
  {
   "id": "pola",
@@ -771,7 +797,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 45000,
-  "sort": 26
+  "sort": 26,
+  "featured": false
  },
  {
   "id": "pola-b",
@@ -796,7 +823,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 123500,
-  "sort": 27
+  "sort": 27,
+  "featured": false
  },
  {
   "id": "vivo",
@@ -821,7 +849,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 55000,
-  "sort": 28
+  "sort": 28,
+  "featured": false
  },
  {
   "id": "viva-classic",
@@ -846,7 +875,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 59000,
-  "sort": 29
+  "sort": 29,
+  "featured": false
  },
  {
   "id": "verna",
@@ -871,7 +901,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 81500,
-  "sort": 30
+  "sort": 30,
+  "featured": false
  },
  {
   "id": "belly-b",
@@ -896,7 +927,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 57500,
-  "sort": 31
+  "sort": 31,
+  "featured": false
  },
  {
   "id": "vito",
@@ -939,7 +971,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 102500,
-  "sort": 32
+  "sort": 32,
+  "featured": false
  },
  {
   "id": "belly",
@@ -964,7 +997,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 46000,
-  "sort": 33
+  "sort": 33,
+  "featured": false
  },
  {
   "id": "vella",
@@ -989,7 +1023,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 107500,
-  "sort": 34
+  "sort": 34,
+  "featured": true
  },
  {
   "id": "reno-p",
@@ -1014,7 +1049,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 85000,
-  "sort": 35
+  "sort": 35,
+  "featured": false
  },
  {
   "id": "matrix",
@@ -1039,7 +1075,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 71500,
-  "sort": 36
+  "sort": 36,
+  "featured": false
  },
  {
   "id": "vista",
@@ -1064,7 +1101,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 95500,
-  "sort": 37
+  "sort": 37,
+  "featured": false
  },
  {
   "id": "vega",
@@ -1089,7 +1127,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 77000,
-  "sort": 38
+  "sort": 38,
+  "featured": false
  },
  {
   "id": "verna-b",
@@ -1120,7 +1159,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 89500,
-  "sort": 39
+  "sort": 39,
+  "featured": false
  },
  {
   "id": "reno-j",
@@ -1145,7 +1185,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 90500,
-  "sort": 40
+  "sort": 40,
+  "featured": false
  },
  {
   "id": "viro-i",
@@ -1170,7 +1211,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 93000,
-  "sort": 41
+  "sort": 41,
+  "featured": false
  },
  {
   "id": "belmonte",
@@ -1197,7 +1239,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 340500,
-  "sort": 42
+  "sort": 42,
+  "featured": true
  },
  {
   "id": "alvira-i",
@@ -1229,7 +1272,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 281000,
-  "sort": 43
+  "sort": 43,
+  "featured": false
  },
  {
   "id": "alvira-ii",
@@ -1258,7 +1302,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 313000,
-  "sort": 44
+  "sort": 44,
+  "featured": false
  },
  {
   "id": "tero-i",
@@ -1285,7 +1330,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 169500,
-  "sort": 45
+  "sort": 45,
+  "featured": true
  },
  {
   "id": "tero-ii",
@@ -1313,7 +1359,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 335000,
-  "sort": 46
+  "sort": 46,
+  "featured": false
  },
  {
   "id": "amora-i",
@@ -1341,7 +1388,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 237000,
-  "sort": 47
+  "sort": 47,
+  "featured": false
  },
  {
   "id": "amora-ii",
@@ -1369,7 +1417,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 172500,
-  "sort": 48
+  "sort": 48,
+  "featured": false
  },
  {
   "id": "mario-i",
@@ -1397,7 +1446,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 292500,
-  "sort": 49
+  "sort": 49,
+  "featured": false
  },
  {
   "id": "mario-ii",
@@ -1425,7 +1475,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 287500,
-  "sort": 50
+  "sort": 50,
+  "featured": false
  },
  {
   "id": "merritta-i",
@@ -1453,7 +1504,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 224500,
-  "sort": 51
+  "sort": 51,
+  "featured": false
  },
  {
   "id": "merritta-ii",
@@ -1482,7 +1534,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 223500,
-  "sort": 52
+  "sort": 52,
+  "featured": true
  },
  {
   "id": "aria",
@@ -1516,7 +1569,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 267000,
-  "sort": 53
+  "sort": 53,
+  "featured": false
  },
  {
   "id": "grand",
@@ -1554,7 +1608,8 @@
   ],
   "drawingCount": 1,
   "price": 186000,
-  "sort": 54
+  "sort": 54,
+  "featured": false
  },
  {
   "id": "arrow-i",
@@ -1583,7 +1638,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 108500,
-  "sort": 55
+  "sort": 55,
+  "featured": false
  },
  {
   "id": "arrow-ii",
@@ -1609,7 +1665,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 74500,
-  "sort": 56
+  "sort": 56,
+  "featured": false
  },
  {
   "id": "arrow-iii",
@@ -1635,7 +1692,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 38000,
-  "sort": 57
+  "sort": 57,
+  "featured": false
  },
  {
   "id": "whisper",
@@ -1661,7 +1719,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 82000,
-  "sort": 58
+  "sort": 58,
+  "featured": false
  },
  {
   "id": "palio",
@@ -1687,7 +1746,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 81500,
-  "sort": 59
+  "sort": 59,
+  "featured": false
  },
  {
   "id": "kliq",
@@ -1713,7 +1773,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 94000,
-  "sort": 60
+  "sort": 60,
+  "featured": false
  },
  {
   "id": "klio",
@@ -1739,7 +1800,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 89000,
-  "sort": 61
+  "sort": 61,
+  "featured": false
  },
  {
   "id": "allon",
@@ -1765,7 +1827,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 46500,
-  "sort": 62
+  "sort": 62,
+  "featured": false
  },
  {
   "id": "sienna",
@@ -1791,7 +1854,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 86000,
-  "sort": 63
+  "sort": 63,
+  "featured": false
  },
  {
   "id": "femina",
@@ -1817,7 +1881,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 109500,
-  "sort": 64
+  "sort": 64,
+  "featured": false
  },
  {
   "id": "milano",
@@ -1843,7 +1908,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 105500,
-  "sort": 65
+  "sort": 65,
+  "featured": false
  },
  {
   "id": "zenith",
@@ -1874,7 +1940,8 @@
   ],
   "drawingCount": 1,
   "price": 98500,
-  "sort": 66
+  "sort": 66,
+  "featured": true
  },
  {
   "id": "capri",
@@ -1902,7 +1969,8 @@
   ],
   "drawingCount": 1,
   "price": 49500,
-  "sort": 67
+  "sort": 67,
+  "featured": false
  },
  {
   "id": "gemini",
@@ -1930,7 +1998,8 @@
   ],
   "drawingCount": 1,
   "price": 89000,
-  "sort": 68
+  "sort": 68,
+  "featured": false
  },
  {
   "id": "vida-iii",
@@ -1956,7 +2025,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 99500,
-  "sort": 69
+  "sort": 69,
+  "featured": false
  },
  {
   "id": "activa-iii",
@@ -1982,7 +2052,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 97500,
-  "sort": 70
+  "sort": 70,
+  "featured": false
  },
  {
   "id": "activa-i",
@@ -2008,7 +2079,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 85500,
-  "sort": 71
+  "sort": 71,
+  "featured": false
  },
  {
   "id": "activa-ii",
@@ -2034,7 +2106,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 102000,
-  "sort": 72
+  "sort": 72,
+  "featured": false
  },
  {
   "id": "star",
@@ -2060,7 +2133,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 68000,
-  "sort": 73
+  "sort": 73,
+  "featured": false
  },
  {
   "id": "oasis",
@@ -2092,7 +2166,8 @@
   ],
   "drawingCount": 1,
   "price": 88500,
-  "sort": 74
+  "sort": 74,
+  "featured": false
  },
  {
   "id": "lexus",
@@ -2124,7 +2199,8 @@
   ],
   "drawingCount": 1,
   "price": 107000,
-  "sort": 75
+  "sort": 75,
+  "featured": false
  },
  {
   "id": "archies",
@@ -2147,7 +2223,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 202500,
-  "sort": 76
+  "sort": 76,
+  "featured": false
  },
  {
   "id": "vivanta",
@@ -2170,7 +2247,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 211000,
-  "sort": 77
+  "sort": 77,
+  "featured": false
  },
  {
   "id": "alexa",
@@ -2193,7 +2271,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 212500,
-  "sort": 78
+  "sort": 78,
+  "featured": false
  },
  {
   "id": "vivon",
@@ -2216,7 +2295,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 86000,
-  "sort": 79
+  "sort": 79,
+  "featured": false
  },
  {
   "id": "glassia",
@@ -2239,7 +2319,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 227000,
-  "sort": 80
+  "sort": 80,
+  "featured": true
  },
  {
   "id": "allura",
@@ -2262,7 +2343,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 137000,
-  "sort": 81
+  "sort": 81,
+  "featured": true
  },
  {
   "id": "ovino",
@@ -2285,7 +2367,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 113000,
-  "sort": 82
+  "sort": 82,
+  "featured": true
  },
  {
   "id": "mellisa",
@@ -2308,7 +2391,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 92500,
-  "sort": 83
+  "sort": 83,
+  "featured": true
  },
  {
   "id": "allegra",
@@ -2331,7 +2415,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 213500,
-  "sort": 84
+  "sort": 84,
+  "featured": true
  },
  {
   "id": "arcelor",
@@ -2354,7 +2439,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 106000,
-  "sort": 85
+  "sort": 85,
+  "featured": true
  },
  {
   "id": "ameo-i",
@@ -2377,7 +2463,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 239000,
-  "sort": 86
+  "sort": 86,
+  "featured": false
  },
  {
   "id": "ameo-ii",
@@ -2400,7 +2487,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 189500,
-  "sort": 87
+  "sort": 87,
+  "featured": false
  },
  {
   "id": "ameo-iii",
@@ -2423,7 +2511,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 200000,
-  "sort": 88
+  "sort": 88,
+  "featured": true
  },
  {
   "id": "lopa",
@@ -2464,7 +2553,8 @@
   "tags": [],
   "drawingCount": 2,
   "price": 22500,
-  "sort": 89
+  "sort": 89,
+  "featured": false
  },
  {
   "id": "lola",
@@ -2493,7 +2583,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 33000,
-  "sort": 90
+  "sort": 90,
+  "featured": false
  },
  {
   "id": "elle",
@@ -2522,7 +2613,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 25000,
-  "sort": 91
+  "sort": 91,
+  "featured": false
  },
  {
   "id": "amilya",
@@ -2545,7 +2637,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 111000,
-  "sort": 92
+  "sort": 92,
+  "featured": false
  },
  {
   "id": "silo",
@@ -2568,7 +2661,8 @@
   "tags": [],
   "drawingCount": 1,
   "price": 240000,
-  "sort": 93
+  "sort": 93,
+  "featured": true
  },
  {
   "id": "asbt-6001",
@@ -2615,7 +2709,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 658500,
-  "sort": 94
+  "sort": 94,
+  "featured": true
  },
  {
   "id": "asbt-6003-g",
@@ -2661,7 +2756,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 533500,
-  "sort": 95
+  "sort": 95,
+  "featured": true
  },
  {
   "id": "asbt-6002",
@@ -2707,7 +2803,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 645000,
-  "sort": 96
+  "sort": 96,
+  "featured": false
  },
  {
   "id": "asbt-6007",
@@ -2754,7 +2851,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 540000,
-  "sort": 97
+  "sort": 97,
+  "featured": false
  },
  {
   "id": "asbt-6004",
@@ -2799,7 +2897,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 665500,
-  "sort": 98
+  "sort": 98,
+  "featured": false
  },
  {
   "id": "asbt-6012",
@@ -2845,7 +2944,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 579000,
-  "sort": 99
+  "sort": 99,
+  "featured": false
  },
  {
   "id": "asbt-6006",
@@ -2891,7 +2991,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 428500,
-  "sort": 100
+  "sort": 100,
+  "featured": false
  },
  {
   "id": "asbt-6016",
@@ -2937,7 +3038,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 586500,
-  "sort": 101
+  "sort": 101,
+  "featured": true
  },
  {
   "id": "asbt-6009",
@@ -2983,7 +3085,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 505500,
-  "sort": 102
+  "sort": 102,
+  "featured": true
  },
  {
   "id": "asbt-6008",
@@ -3028,7 +3131,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 642500,
-  "sort": 103
+  "sort": 103,
+  "featured": false
  },
  {
   "id": "asbt-6010",
@@ -3076,7 +3180,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 457500,
-  "sort": 104
+  "sort": 104,
+  "featured": false
  },
  {
   "id": "asbt-6005",
@@ -3124,7 +3229,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 1461000,
-  "sort": 105
+  "sort": 105,
+  "featured": true
  },
  {
   "id": "asbt-6015",
@@ -3170,7 +3276,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 631000,
-  "sort": 106
+  "sort": 106,
+  "featured": false
  },
  {
   "id": "nano",
@@ -3213,7 +3320,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 556500,
-  "sort": 107
+  "sort": 107,
+  "featured": true
  },
  {
   "id": "majesty",
@@ -3256,7 +3364,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 657500,
-  "sort": 108
+  "sort": 108,
+  "featured": false
  },
  {
   "id": "asbt-6021",
@@ -3302,7 +3411,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 1390000,
-  "sort": 109
+  "sort": 109,
+  "featured": true
  },
  {
   "id": "asbt-6022",
@@ -3349,7 +3459,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 1724000,
-  "sort": 110
+  "sort": 110,
+  "featured": false
  },
  {
   "id": "asbt-6023",
@@ -3394,7 +3505,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 1311500,
-  "sort": 111
+  "sort": 111,
+  "featured": false
  },
  {
   "id": "morena",
@@ -3439,7 +3551,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 521500,
-  "sort": 112
+  "sort": 112,
+  "featured": true
  },
  {
   "id": "asbt-6018",
@@ -3484,7 +3597,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 1107000,
-  "sort": 113
+  "sort": 113,
+  "featured": false
  },
  {
   "id": "asbt-6020",
@@ -3530,7 +3644,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 450500,
-  "sort": 114
+  "sort": 114,
+  "featured": false
  },
  {
   "id": "asbt-6024",
@@ -3574,7 +3689,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 1751500,
-  "sort": 115
+  "sort": 115,
+  "featured": false
  },
  {
   "id": "vello-sauna-heater",
@@ -3603,7 +3719,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 42000,
-  "sort": 116
+  "sort": 116,
+  "featured": true
  },
  {
   "id": "vello-nx-tower-heater",
@@ -3629,7 +3746,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 25500,
-  "sort": 117
+  "sort": 117,
+  "featured": true
  },
  {
   "id": "kilo-sauna-cabin",
@@ -3659,7 +3777,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 158000,
-  "sort": 118
+  "sort": 118,
+  "featured": true
  },
  {
   "id": "milo-steam-and-sauna-cabin",
@@ -3682,7 +3801,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 188000,
-  "sort": 119
+  "sort": 119,
+  "featured": true
  },
  {
   "id": "altemo-kimera-steam-generator",
@@ -3708,7 +3828,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 80500,
-  "sort": 120
+  "sort": 120,
+  "featured": false
  },
  {
   "id": "viva-steam-generator",
@@ -3727,7 +3848,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 88500,
-  "sort": 121
+  "sort": 121,
+  "featured": false
  },
  {
   "id": "traditional-flow-steam-generator",
@@ -3754,7 +3876,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 84500,
-  "sort": 122
+  "sort": 122,
+  "featured": false
  },
  {
   "id": "arrow-steam-generator",
@@ -3783,7 +3906,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 68000,
-  "sort": 123
+  "sort": 123,
+  "featured": false
  },
  {
   "id": "chilled-shower-unit",
@@ -3809,7 +3933,8 @@
   "tags": [],
   "drawingCount": 0,
   "price": 85500,
-  "sort": 124
+  "sort": 124,
+  "featured": false
  },
  {
   "id": "ozone-chilled-bath-unit",
@@ -3833,6 +3958,7 @@
   "tags": [],
   "drawingCount": 0,
   "price": 93000,
-  "sort": 125
+  "sort": 125,
+  "featured": false
  }
 ]

@@ -8,8 +8,10 @@ use App\Models\Banner;
 use App\Models\Category;
 use App\Models\Enquiry;
 use App\Models\Order;
+use App\Models\Page;
 use App\Models\Product;
 use App\Models\Refund;
+use App\Models\Setting;
 use App\Models\Subcategory;
 use Illuminate\Pagination\Paginator;
 use Illuminate\Support\Facades\Cache;
@@ -33,6 +35,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        /* Company details and home page text saved in Admin > Settings replace the defaults in config/shop.php. */
+        Setting::applyToConfig();
+
         /* The site does not use Tailwind; the Bootstrap 4 markup is styled in account.css and admin.css. */
         Paginator::useBootstrapFour();
 
@@ -49,6 +54,10 @@ class AppServiceProvider extends ServiceProvider
                     'prices' => (object) $products->whereNotNull('price')->pluck('price', 'id')->all(),
                 ];
             }));
+        });
+
+        View::composer(Page::EDITABLE, function ($view): void {
+            $view->with('page', Page::where('slug', $view->name())->firstOrFail());
         });
 
         View::composer('index', function ($view): void {

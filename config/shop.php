@@ -44,6 +44,41 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Home page text
+    |--------------------------------------------------------------------------
+    |
+    | Defaults for the home page sections. Edit them in Admin > Settings;
+    | saved values override these. Paragraphs are separated by a blank line.
+    |
+    */
+
+    'home' => [
+        'trust' => [
+            ['value' => '3 Decades', 'label' => 'of bathing solutions'],
+            ['value' => '15 Years', 'label' => 'frame warranty'],
+            ['value' => '5 Years', 'label' => 'acrylic body warranty'],
+            ['value' => '2 Years', 'label' => 'component warranty'],
+        ],
+        'about_title' => 'Apple: Acrylic Bathtub Manufacturer in India',
+        'about_text' => "Apple Thermo was established three decades ago, specialising in manufacturing and designing bathroom products to suit Indian conditions and habits, committed to bringing beautiful bathing experiences which relax both your mind and body.\n\nBased in Mumbai, Apple has carved a niche as one of India's promising and dynamic companies for bathroom luxury products: acrylic bathtubs, steam multi-function rooms, shower panels, steam and sauna bath systems, whirlpool bath systems, customised swimming pools and health clubs.",
+        'categories_title' => 'Shop by Category',
+        'featured_title' => 'Featured Products',
+        'featured_text' => 'A selection from our catalogue. Open any product to see its photos, sizes and options.',
+        'cta_title' => 'Customize Your Own Bathtub',
+        'cta_text' => 'Choose the size, series and massage features that suit your space.',
+        'features_title' => 'Hydrotherapy Features',
+        'features' => [
+            ['title' => 'Whirlpool Massage', 'text' => 'Pressurised water and air delivered through positioned jets to relieve muscle tension and enhance circulation.'],
+            ['title' => 'Airpool Massage', 'text' => 'A bubble massage that produces calm, relieves stress and helps hydrate and soften the skin.'],
+            ['title' => 'Chroma Massage', 'text' => 'Coloured light mingles with thousands of bubbles to help restore balance and well-being.'],
+            ['title' => 'Heat Massage', 'text' => 'Water, air and heat combine for deep relaxation of muscles and joints.'],
+        ],
+        'bulk_title' => 'For Bulk and Project Orders',
+        'bulk_text' => 'Builders, architects, hotels, resorts and health clubs: share your requirement and quantities with our sales team.',
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
     | Price rules
     |--------------------------------------------------------------------------
     |

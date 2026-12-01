@@ -22,6 +22,7 @@ class ProductController extends Controller
         return view('admin.products.index', [
             'products' => Product::query()
                 ->when($request->filled('category'), fn ($query) => $query->where('category', $request->query('category')))
+                ->when($request->boolean('featured'), fn ($query) => $query->where('is_featured', true))
                 ->when($search !== '', fn ($query) => $query->where(fn ($inner) => $inner
                     ->where('name', 'like', "%{$search}%")
                     ->orWhere('id', 'like', "%{$search}%")))

@@ -1,3 +1,7 @@
+@php
+    $home = config('shop.home');
+    $paragraphs = fn (?string $text) => array_filter(preg_split('/\R\s*\R/', trim((string) $text)));
+@endphp
 <?php
 $pageTitle = 'Apple Bath Tub | Acrylic Bathtubs, Spas, Steam and Sauna | Apple Thermo Sanitation Pvt Ltd';
 $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, whirlpool systems, massage spas, steam rooms, sauna and steam generators.';
@@ -17,24 +21,22 @@ $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, w
     <div class="dots" id="dots"></div>
 </div>
 @endif
+@if (collect($home['trust'])->filter(fn ($item) => filled($item['value'] ?? null))->isNotEmpty())
 <div class="trust">
-    <div><b>3 Decades</b>of bathing solutions</div>
-    <div><b>15 Years</b>frame warranty</div>
-    <div><b>5 Years</b>acrylic body warranty</div>
-    <div><b>2 Years</b>component warranty</div>
+    @foreach ($home['trust'] as $item)
+        @if (filled($item['value'] ?? null))<div><b>{{ $item['value'] }}</b>{{ $item['label'] ?? '' }}</div>@endif
+    @endforeach
 </div>
+@endif
 
 <section class="block">
     <div class="wrap split">
         <img src="images/banners/about.webp" alt="Enjoying a relaxing bath" loading="lazy">
         <div>
-            <h2>Apple: Acrylic Bathtub Manufacturer in India</h2>
-            <p>Apple Thermo was established three decades ago, specialising in manufacturing and designing bathroom
-                products to suit Indian conditions and habits, committed to bringing beautiful bathing experiences which
-                relax both your mind and body.</p>
-            <p>Based in Mumbai, Apple has carved a niche as one of India's promising and dynamic companies for bathroom
-                luxury products: acrylic bathtubs, steam multi-function rooms, shower panels, steam and sauna bath
-                systems, whirlpool bath systems, customised swimming pools and health clubs.</p>
+            <h2>{{ $home['about_title'] }}</h2>
+            @foreach ($paragraphs($home['about_text']) as $paragraph)
+                <p>{{ $paragraph }}</p>
+            @endforeach
             <a class="btn" href="about.php">Read More</a>
         </div>
     </div>
@@ -43,7 +45,7 @@ $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, w
 <section class="block soft">
     <div class="wrap">
         <div class="title">
-            <h2>Shop by Category</h2>
+            <h2>{{ $home['categories_title'] }}</h2>
         </div>
         <div class="tiles" id="tiles"></div>
     </div>
@@ -52,8 +54,8 @@ $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, w
 <section class="block">
     <div class="wrap">
         <div class="title">
-            <h2>Featured Products</h2>
-            <p>A selection from our catalogue. Open any product to see its photos, sizes and options.</p>
+            <h2>{{ $home['featured_title'] }}</h2>
+            @if ($home['featured_text'])<p>{{ $home['featured_text'] }}</p>@endif
         </div>
         <div class="tabs" id="tabs"></div>
         <div class="grid" id="featured"></div>
@@ -63,8 +65,8 @@ $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, w
 
 <section class="cta" style="background-image:url('images/banners/custom.webp')">
     <div class="wrap">
-        <h2>Customize Your Own Bathtub</h2>
-        <p>Choose the size, series and massage features that suit your space.</p><a class="btn light"
+        <h2>{{ $home['cta_title'] }}</h2>
+        <p>{{ $home['cta_text'] }}</p><a class="btn light"
             href="customize.php">Customize Now</a>
     </div>
 </section>
@@ -72,26 +74,17 @@ $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, w
 <section class="block soft">
     <div class="wrap">
         <div class="title">
-            <h2>Hydrotherapy Features</h2>
+            <h2>{{ $home['features_title'] }}</h2>
         </div>
         <div class="features">
-            <div>
-                <h3>Whirlpool Massage</h3>
-                <p>Pressurised water and air delivered through positioned jets to relieve muscle tension and enhance
-                    circulation.</p>
-            </div>
-            <div>
-                <h3>Airpool Massage</h3>
-                <p>A bubble massage that produces calm, relieves stress and helps hydrate and soften the skin.</p>
-            </div>
-            <div>
-                <h3>Chroma Massage</h3>
-                <p>Coloured light mingles with thousands of bubbles to help restore balance and well-being.</p>
-            </div>
-            <div>
-                <h3>Heat Massage</h3>
-                <p>Water, air and heat combine for deep relaxation of muscles and joints.</p>
-            </div>
+            @foreach ($home['features'] as $feature)
+                @if (filled($feature['title'] ?? null))
+                    <div>
+                        <h3>{{ $feature['title'] }}</h3>
+                        <p>{{ $feature['text'] ?? '' }}</p>
+                    </div>
+                @endif
+            @endforeach
         </div>
     </div>
 </section>
@@ -99,9 +92,8 @@ $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, w
 <section class="block">
     <div class="wrap split">
         <div>
-            <h2>For Bulk and Project Orders</h2>
-            <p>Builders, architects, hotels, resorts and health clubs: share your requirement and quantities with our
-                sales team.</p><a class="btn" href="contact.php">Contact Sales</a>
+            <h2>{{ $home['bulk_title'] }}</h2>
+            <p>{{ $home['bulk_text'] }}</p><a class="btn" href="contact.php">Contact Sales</a>
         </div>
         <img src="images/banners/wellness.webp" alt="Relaxing at a spa pool" loading="lazy">
     </div>
@@ -140,12 +132,16 @@ document.getElementById('tiles').innerHTML = CATEGORIES.map(function(c) {
     return '<a class="tile" href="products.php?cat=' + c.id + '"><img src="' + c.image + '" alt="' + c.name +
         '" loading="lazy"><div><h3>' + c.name + '</h3>' + n + ' products</div></a>';
 }).join('');
-var picks = {
-    'bathtubs': ['merritta-ii', 'joy-iii', 'aston', 'belmonte', 'anya', 'vella', 'tero-i', 'zenith'],
-    'spas': ['asbt-6001', 'asbt-6003-g', 'asbt-6009', 'asbt-6016', 'nano', 'morena', 'asbt-6005', 'asbt-6021'],
-    'steam-rooms': ['allegra', 'ameo-iii', 'arcelor', 'ovino', 'allura', 'silo', 'mellisa', 'glassia'],
-    'sauna': ['kilo-sauna-cabin', 'milo-steam-and-sauna-cabin', 'vello-sauna-heater', 'vello-nx-tower-heater']
-};
+/* Featured products (ticked in Admin > Products), grouped by category in menu order */
+var picks = {};
+CATEGORIES.forEach(function(c) {
+    var ids = PRODUCTS.filter(function(p) {
+        return p.featured && p.category === c.id;
+    }).map(function(p) {
+        return p.id;
+    });
+    if (ids.length) picks[c.id] = ids.slice(0, 8);
+});
 var tabs = document.getElementById('tabs');
 
 function feature(id) {
@@ -161,7 +157,9 @@ tabs.innerHTML = Object.keys(picks).map(function(k) {
 tabs.onclick = function(e) {
     if (e.target.dataset.c) feature(e.target.dataset.c);
 };
-feature('bathtubs');
+var firstPick = Object.keys(picks)[0];
+if (firstPick) feature(firstPick);
+else document.getElementById('tabs').parentNode.parentNode.hidden = true;
 </script>
 </body>
 

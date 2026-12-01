@@ -20,6 +20,7 @@ class ProductRequest extends FormRequest
     {
         $this->merge([
             'is_active' => $this->boolean('is_active'),
+            'is_featured' => $this->boolean('is_featured'),
             'id' => $this->isMethod('post') ? Str::slug((string) ($this->input('id') ?: $this->input('name'))) : null,
             'series' => array_values(array_filter((array) $this->input('series', []))),
         ]);
@@ -47,6 +48,7 @@ class ProductRequest extends FormRequest
             'price' => ['nullable', 'integer', 'min:0', 'max:100000000'],
             'description' => ['nullable', 'string', 'max:10000'],
             'is_active' => ['boolean'],
+            'is_featured' => ['boolean'],
             'weight_kg' => ['required', 'numeric', 'min:0.1', 'max:5000'],
             'length_cm' => ['required', 'integer', 'min:1', 'max:1000'],
             'breadth_cm' => ['required', 'integer', 'min:1', 'max:1000'],

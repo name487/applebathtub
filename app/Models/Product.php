@@ -10,7 +10,7 @@ use Illuminate\Database\Eloquent\Model;
 
 #[Fillable([
     'id', 'name', 'category', 'sub', 'series', 'sizes', 'images', 'description', 'specs', 'tags',
-    'drawing_count', 'price', 'is_active', 'weight_kg', 'length_cm', 'breadth_cm', 'height_cm', 'sort_order',
+    'drawing_count', 'price', 'is_active', 'is_featured', 'weight_kg', 'length_cm', 'breadth_cm', 'height_cm', 'sort_order',
 ])]
 class Product extends Model
 {
@@ -36,6 +36,7 @@ class Product extends Model
             'tags' => 'array',
             'price' => 'integer',
             'is_active' => 'boolean',
+            'is_featured' => 'boolean',
             'weight_kg' => 'float',
         ];
     }
@@ -79,6 +80,7 @@ class Product extends Model
             'specs' => (object) ($this->specs ?? []),
             'tags' => $this->tags ?? [],
             'drawingCount' => $this->drawing_count,
+            'featured' => $this->is_featured,
         ];
     }
 }

@@ -21,8 +21,10 @@
             <a href="{{ route('admin.products.index') }}" @class(['on' => request()->routeIs('admin.products.*')])>Products</a>
             <a href="{{ route('admin.categories.index') }}" @class(['on' => request()->routeIs('admin.categories.*')])>Categories</a>
             <a href="{{ route('admin.banners.index') }}" @class(['on' => request()->routeIs('admin.banners.*')])>Home banners</a>
+            <a href="{{ route('admin.pages.index') }}" @class(['on' => request()->routeIs('admin.pages.*')])>Pages</a>
             <a href="{{ route('admin.customers.index') }}" @class(['on' => request()->routeIs('admin.customers.*')])>Customers</a>
             <a href="{{ route('admin.enquiries.index') }}" @class(['on' => request()->routeIs('admin.enquiries.*')])>Enquiries @if ($adminCounts['enquiries'])<span class="count">{{ $adminCounts['enquiries'] }}</span>@endif</a>
+            <a href="{{ route('admin.settings.edit') }}" @class(['on' => request()->routeIs('admin.settings.*')])>Settings</a>
         </nav>
         <div class="bottom">
             <nav><a href="{{ route('home') }}" target="_blank">View website ↗</a></nav>

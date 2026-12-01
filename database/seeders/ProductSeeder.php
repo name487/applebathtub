@@ -38,6 +38,7 @@ class ProductSeeder extends Seeder
                 $product->fill([
                     'price' => $item['price'],
                     'is_active' => true,
+                    'is_featured' => $item['featured'] ?? false,
                     'weight_kg' => $weights[$item['category']] ?? 10,
                     ...$this->boxSize($item['sizes'][0] ?? null),
                 ]);

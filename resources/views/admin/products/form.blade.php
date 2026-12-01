@@ -74,6 +74,7 @@
                 <h2>Price &amp; visibility</h2>
                 <div class="field"><label>Price (₹) <small>leave empty for "Price on Request"</small></label><input name="price" type="number" min="0" value="{{ old('price', $product->price) }}"></div>
                 <div class="field"><label style="font-weight:400"><input type="checkbox" name="is_active" value="1" @checked(old('is_active', $product->is_active))> Show in the shop</label></div>
+                <div class="field"><label style="font-weight:400"><input type="checkbox" name="is_featured" value="1" @checked(old('is_featured', $product->is_featured))> Featured on the home page <small>(up to 8 per category are shown)</small></label></div>
                 <p class="muted"><small>Option prices (colour, size, massage package) are worked out from this price with the rules in <code>config/shop.php</code>.</small></p>
             </div>
             <div class="card">
