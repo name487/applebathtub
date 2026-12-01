@@ -1,6 +1,6 @@
 <?php
 /* Common header for every page. Pages set $pageTitle and $pageDescription before including. */
-require __DIR__ . '/config.php';
+require resource_path('views/includes/config.blade.php');
 $pageStyles = array_merge(['style'], $pageStyles ?? []);
 ?>
 <!DOCTYPE html>
