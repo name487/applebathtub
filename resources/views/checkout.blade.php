@@ -3,8 +3,8 @@ $pageTitle = 'Checkout | Apple Bath Tub';
 $pageDescription = 'Enter your details to place an order request.';
 $pageStyles = ['shop'];
 $pageScripts = ['shop'];
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="banner shop-banner">
     <div class="wrap">
         <nav class="steps" aria-label="Order progress"><a href="cart.php" class="done"><i>1</i>Shopping
@@ -100,7 +100,7 @@ include __DIR__ . '/includes/header.php';
         </form>
     </div>
 </section>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 <script>
 var form = document.getElementById('form'),
     esc = APP.esc,

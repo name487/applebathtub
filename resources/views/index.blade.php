@@ -1,8 +1,8 @@
 <?php
 $pageTitle = 'Apple Bath Tub | Acrylic Bathtubs, Spas, Steam and Sauna | Apple Thermo Sanitation Pvt Ltd';
 $pageDescription = 'Apple Thermo Sanitation Pvt Ltd, Mumbai: acrylic bathtubs, whirlpool systems, massage spas, steam rooms, sauna and steam generators.';
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="hero">
     <div class="slide on"><img src="images/banners/hero-1.webp" alt="The Purest Form of Bathing Luxury">
         <div class="wrap"><span>Cascade Series</span>
@@ -123,7 +123,7 @@ include __DIR__ . '/includes/header.php';
         <img src="images/banners/wellness.webp" alt="Relaxing at a spa pool" loading="lazy">
     </div>
 </section>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 <script>
 var slides = document.querySelectorAll('.slide'),
     dots = document.getElementById('dots'),

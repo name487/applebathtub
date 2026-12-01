@@ -1,4 +1,5 @@
 <?php
+require __DIR__ . '/config.php';
 /* Common footer for every page, followed by the shared scripts.
    Each page closes </body></html> after its own script. */
 $social = [];

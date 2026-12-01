@@ -3,8 +3,8 @@ $pageTitle = 'Wishlist | Apple Bath Tub';
 $pageDescription = 'Products you have saved.';
 $pageStyles = ['shop'];
 $pageScripts = ['shop'];
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="banner shop-banner">
     <div class="wrap">
         <h1>Wishlist</h1>
@@ -14,7 +14,7 @@ include __DIR__ . '/includes/header.php';
 <section class="block">
     <div class="wrap" id="wish"></div>
 </section>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 <script>
 var box = document.getElementById('wish'),
     esc = APP.esc;

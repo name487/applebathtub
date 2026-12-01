@@ -26,11 +26,14 @@ $categories = [
     'chilled-showers' => ['name' => 'Chilled Showers', 'image' => 'images/banners/chill.webp', 'subs' => []],
 ];
 
-/* Escape text for HTML */
-function e($text) {
-    return htmlspecialchars((string) $text, ENT_QUOTES, 'UTF-8');
+/* Escape text for HTML. Laravel already provides e(), so only define it outside Laravel. */
+if (! function_exists('e')) {
+    function e($text) {
+        return htmlspecialchars((string) $text, ENT_QUOTES, 'UTF-8');
+    }
 }
 
+if (! function_exists('icon')) {
 function icon($name) {
     static $icons = [
         'search' => '<path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4-4"/>',
@@ -44,8 +47,11 @@ function icon($name) {
     ];
     return '<svg viewBox="0 0 24 24" aria-hidden="true">' . $icons[$name] . '</svg>';
 }
+}
 
 /* Link to call the company, or an empty string when no number is set */
+if (! function_exists('phone_link')) {
 function phone_link($phone) {
     return $phone ? '<a href="tel:' . e(preg_replace('/\s/', '', $phone)) . '">' . icon('phone') . e($phone) . '</a>' : '';
+}
 }

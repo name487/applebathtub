@@ -1,8 +1,8 @@
 <?php
 $pageTitle = 'Contact Us | Apple Bath Tub';
 $pageDescription = 'Contact Apple Thermo Sanitation Pvt Ltd, Andheri West, Mumbai.';
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="banner">
     <div class="wrap">
         <h1>Contact Us</h1>
@@ -33,7 +33,7 @@ include __DIR__ . '/includes/header.php';
 </section>
 <iframe class="map" loading="lazy" title="Location map"
     src="https://www.google.com/maps?q=C.D.+Barfiwala+Road,+Juhu+Lane,+Andheri+West,+Mumbai+400058&output=embed"></iframe>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 <script>
 APP.bindForm(document.getElementById('form'), 'Website enquiry');
 document.getElementById('details').innerHTML = '<h2 style="margin-top:0">' + SITE.company +

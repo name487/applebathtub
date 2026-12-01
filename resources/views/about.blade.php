@@ -1,8 +1,8 @@
 <?php
 $pageTitle = 'About Us | Apple Thermo Sanitation Pvt Ltd';
 $pageDescription = 'About Apple Thermo Sanitation Pvt Ltd, Mumbai: three decades of bathing systems.';
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="banner">
     <div class="wrap">
         <h1>About Us</h1>
@@ -90,7 +90,7 @@ include __DIR__ . '/includes/header.php';
         </div>
     </div>
 </section>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 </body>
 
 </html>

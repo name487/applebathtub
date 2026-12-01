@@ -3,8 +3,8 @@ $pageTitle = 'Product | Apple Bath Tub';
 $pageDescription = 'Apple Bathing Systems product details.';
 $pageStyles = ['product'];
 $bodyClass = 'pdp';
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="wrap" id="view"></div>
 <section class="block soft" id="relatedBlock">
     <div class="wrap">
@@ -23,7 +23,7 @@ include __DIR__ . '/includes/header.php';
         ›
     </button>
 </div>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 <script>
 (function() {
     var id = new URLSearchParams(location.search).get("id"),

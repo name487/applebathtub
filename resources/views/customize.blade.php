@@ -1,8 +1,8 @@
 <?php
 $pageTitle = 'Customize Your Bathtub | Apple Bath Tub';
 $pageDescription = 'Tell us the size, series and features you want and request a quotation.';
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="banner">
     <div class="wrap">
         <h1>Customize Your Bathtub</h1>
@@ -82,7 +82,7 @@ include __DIR__ . '/includes/header.php';
         </div>
     </div>
 </section>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 <script>
 APP.bindForm(document.getElementById('form'), 'Custom bathtub request');
 </script>

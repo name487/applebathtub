@@ -1,8 +1,8 @@
 <?php
 $pageTitle = 'Products | Apple Bath Tub';
 $pageDescription = 'Browse Apple bathtubs, spas, steam rooms, sauna, steam generators and chilled showers.';
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="banner">
     <div class="wrap">
         <h1 id="heading">All Products</h1>
@@ -31,7 +31,7 @@ include __DIR__ . '/includes/header.php';
         <div class="info" id="info" hidden></div>
     </div>
 </div>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 <script>
 var q = new URLSearchParams(location.search),
     cat = q.get('cat'),

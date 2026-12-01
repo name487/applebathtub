@@ -1,8 +1,8 @@
 <?php
 $pageTitle = 'Terms & Conditions | Apple Bath Tub';
 $pageDescription = 'Terms of use of the website and sale of products by Apple Thermo Sanitation Pvt Ltd.';
-include __DIR__ . '/includes/header.php';
 ?>
+@include('includes.header')
 <div class="banner">
     <div class="wrap">
         <h1>Terms &amp; Conditions</h1>
@@ -10,7 +10,7 @@ include __DIR__ . '/includes/header.php';
     </div>
 </div>
 <div class="wrap shop">
-    <?php include __DIR__ . '/includes/info-nav.php'; ?>
+    @include('includes.info-nav')
 
     <article class="prose">
         <p class="updated">Last updated: 1 December 2026</p>
@@ -58,7 +58,7 @@ include __DIR__ . '/includes/header.php';
             400 058</p>
     </article>
 </div>
-<?php include __DIR__ . '/includes/footer.php'; ?>
+@include('includes.footer')
 </body>
 
 </html>
